@@ -1,0 +1,18 @@
+<input class="form-control mb-2" [(ngModel)]="job.title" placeholder="Job Title">
+<input class="form-control mb-2" [(ngModel)]="job.company" placeholder="Company">
+<input class="form-control mb-2" [(ngModel)]="job.location" placeholder="Location">
+<textarea class="form-control mb-2" [(ngModel)]="job.description" placeholder="Description"></textarea>
+
+<button class="btn btn-success" (click)="postJob()">Post Job</button>
+<div *ngFor="let job of jobService.getJobs()" class="card mt-3">
+  <div class="card-body">
+    <h5>{{ job.title }}</h5>
+    <p>Applicants: {{ job.applicants?.length }}</p>
+
+    <ul>
+      <li *ngFor="let email of job.applicants">
+        {{ email }}
+      </li>
+    </ul>
+  </div>
+</div>

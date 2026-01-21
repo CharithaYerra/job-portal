@@ -1,0 +1,8 @@
+<input class="form-control mb-2" [(ngModel)]="email" placeholder="Email">
+
+<select class="form-control mb-2" [(ngModel)]="role">
+  <option value="jobseeker">Job Seeker</option>
+  <option value="recruiter">Recruiter</option>
+</select>
+
+<button class="btn btn-success w-100" (click)="login()">Login</button>

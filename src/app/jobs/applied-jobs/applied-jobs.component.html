@@ -1,0 +1,12 @@
+<div class="container mt-4">
+  <h3>Applied Jobs</h3>
+
+  <div *ngFor="let job of appliedJobs" class="card mt-3">
+    <div class="card-body">
+      <h5>{{ job.title }}</h5>
+      <p>{{ job.company }} - {{ job.location }}</p>
+    </div>
+  </div>
+
+  <p *ngIf="appliedJobs.length === 0">No applications yet.</p>
+</div>
